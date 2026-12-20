@@ -1,82 +1,172 @@
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/bt.h>
-#include <dt-bindings/zmk/outputs.h>
 #include <dt-bindings/zmk/pointing.h>
 
+// Layer definitions
 #define BASE 0
-#define NAV  1
-#define SYM  2
-#define ADJ  3
+#define SHIFT 1
+#define EXT 2
+#define SYM1 3
+#define SYM2 4
+#define FNC 5
+#define MOUSE 6
+
+&sk {
+    // Keep sticky modifiers active across other modifier presses.
+    ignore-modifiers;
+    // Release the sticky modifier as soon as the next key is pressed.
+    quick-release;
+};
 
 / {
-    conditional_layers {
-        compatible = "zmk,conditional-layers";
-        tri_layer {
-            if-layers = <1 2>;
-            then-layer = <3>;
+    behaviors {
+        // Match the Urchin's home-row mod timing.
+        hm: homerow_mods {
+            compatible = "zmk,behavior-hold-tap";
+            display-name = "Home-row mods";
+            #binding-cells = <2>;
+            tapping-term-ms = <200>;
+            quick-tap-ms = <200>;
+            require-prior-idle-ms = <125>;
+            flavor = "balanced";
+            bindings = <&kp>, <&kp>;
+        };
+
+        // Mod-Morph: Backspace on tap, Delete on Shift+Tap
+        bspc_del: backspace_delete {
+            compatible = "zmk,behavior-mod-morph";
+            display-name = "Backspace / Delete";
+            #binding-cells = <0>;
+            bindings = <&kp BSPC>, <&kp DEL>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+    };
+
+    macros {
+        // Send and release all modifiers to clear stuck modifiers on the host.
+        unstick: unstick {
+            display-name = "Unstick modifiers";
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LSHIFT &kp RSHIFT &kp LCTRL &kp RCTRL &kp LALT &kp RALT &kp LGUI &kp RGUI>;
+        };
+    };
+
+    combos {
+        compatible = "zmk,combos";
+
+        // Space and Sym thumbs.
+        combo_sym2 {
+            timeout-ms = <200>;
+            key-positions = <38 40>;
+            bindings = <&mo SYM2>;
+        };
+
+        // A and H.
+        combo_caps_word {
+            timeout-ms = <50>;
+            key-positions = <16 19>;
+            bindings = <&caps_word>;
         };
     };
 
     keymap {
         compatible = "zmk,keymap";
 
-        base {
-            display-name = "BASE";
+        // Base alpha layer
+        default_layer {
+            display-name = "Base";
             bindings = <
-                &kp TAB   &kp Q &kp W &kp E &kp R &kp T   &kp Y &kp U  &kp I     &kp O   &kp P    &kp BSPC
-                &kp LCTRL &kp A &kp S &kp D &kp F &kp G   &kp H &kp J  &kp K     &kp L   &kp SEMI &kp SQT
-                &kp LSHFT &kp Z &kp X &kp C &kp V &kp B   &kp N &kp M  &kp COMMA &kp DOT &kp FSLH &kp ESC
-                                &kp LGUI &mo 1 &kp SPACE   &kp RET &mo 2 &kp RALT
+                &kp TAB     &kp B        &kp Y         &kp O       &kp U       &kp Z        &kp Q     &kp L       &kp D       &kp W         &kp V        &kp BSPC
+                &kp ESC     &hm LCTRL C  &hm LSHIFT I  &hm LGUI E  &hm LALT A  &kp SQT      &kp FSLH  &hm RALT H  &hm RGUI T  &hm RSHIFT S  &hm RCTRL N  &kp DEL
+                &kp LSHIFT  &kp G        &kp X         &kp J       &kp K       &kp COMMA    &kp DOT   &kp R       &kp M       &kp F         &kp P        &kp ENTER
+                                                       &kp LGUI    &sl EXT     &kp SPACE    &sl SHIFT  &sl SYM1  &kp RALT
             >;
         };
 
-        nav {
-            display-name = "NAV";
+        // Base layer shifted
+        shift_layer {
+            display-name = "Shift";
             bindings = <
-                &kp TAB     &kp N1          &kp N2       &kp N3       &kp N4       &kp N5         &kp N6   &kp N7   &kp N8 &kp N9    &kp N0 &kp BSPC
-                &bt BT_CLR  &bt BT_SEL 0    &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_SEL 4   &kp LEFT &kp DOWN &kp UP &kp RIGHT &trans &trans
-                &kp LSHFT   &studio_unlock  &trans       &trans       &trans       &trans         &trans   &trans   &trans &trans    &trans &trans
-                                                &kp LGUI     &trans       &kp SPACE      &kp RET  &trans   &kp RALT
+                &trans  &kp LS(B)  &kp LS(Y)  &kp LS(O)  &kp LS(U)  &kp LS(Z)    &kp LS(Q)  &kp LS(L)  &kp LS(D)  &kp LS(W)  &kp LS(V)  &trans
+                &trans  &kp LS(C)  &kp LS(I)  &kp LS(E)  &kp LS(A)  &kp DQT      &kp QMARK  &kp LS(H)  &kp LS(T)  &kp LS(S)  &kp LS(N)  &trans
+                &trans  &kp LS(G)  &kp LS(X)  &kp LS(J)  &kp LS(K)  &kp SEMI     &kp COLON  &kp LS(R)  &kp LS(M)  &kp LS(F)  &kp LS(P)  &trans
+                                              &trans     &mo EXT    &kp SPACE    &sl SHIFT  &sl SYM1  &trans
             >;
         };
 
-        sym {
-            display-name = "SYM";
+        // Main modifiers and arrow keys
+        ext_layer {
+            display-name = "EXT";
             bindings = <
-                &kp TAB   &kp EXCL &kp AT &kp HASH &kp DLLR &kp PRCNT   &kp CARET &kp AMPS  &kp KP_MULTIPLY &kp LPAR &kp RPAR &kp BSPC
-                &kp LCTRL &trans   &trans &trans   &trans   &trans      &kp MINUS &kp EQUAL &kp LBKT        &kp RBKT &kp BSLH &kp GRAVE
-                &kp LSHFT &trans   &trans &trans   &trans   &trans      &kp UNDER &kp PLUS  &kp LBRC        &kp RBRC &kp PIPE &kp TILDE
-                                          &kp LGUI &trans   &kp SPACE   &kp RET   &trans    &kp RALT
+                &trans  &kp ESC    &kp LG(X)   &kp LG(V)  &sk LA(LSHIFT)  &key_repeat          &kp PG_UP     &kp HOME   &kp UP      &kp END       &key_repeat   &trans
+                &trans  &sk LCTRL  &sk LSHIFT  &sk LGUI   &sk LALT        &sk LA(LS(LCTRL))    &kp PG_DN     &kp LEFT   &kp DOWN    &kp RIGHT     &kp DEL       &trans
+                &trans  &kp LC(Z)  &kp LC(X)   &kp LC(C)  &kp LC(V)       &kp TAB              &kp LC(BSPC)  &bspc_del  &kp C_MUTE  &kp C_VOL_DN  &kp C_VOL_UP  &trans
+                                               &trans     &trans          &kp LCTRL            &kp ENTER  &mo FNC  &trans
             >;
         };
 
-        adj {
-            display-name = "ADJ";
+        // Numbers and symbols
+        sym1_layer {
+            display-name = "Sym";
             bindings = <
-                &mo TAB   &trans &kp F7 &kp F8 &kp F9 &kp F12   &kp C_VOL_DN &kp C_MUTE  &kp C_VOL_UP &trans &trans &kp BSPC
-                &kp LCTRL &trans &kp F4 &kp F5 &kp F6 &kp F11   &trans       &trans      &trans       &trans &trans &trans
-                &bt LSHFT &trans &kp F1 &kp F2 &kp F3 &kp F10   &trans       &trans      &trans       &trans &trans &trans
-                                   &kp LGUI &mo NAV &kp SPACE   &kp RET &mo 2 &kp RALT
+                &trans  &kp LESS_THAN    &kp GREATER_THAN  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp BACKSLASH     &kp PLUS   &kp N7  &kp N8  &kp N9  &kp EQUAL  &trans
+                &trans  &kp EXCLAMATION  &kp AT            &kp LPAR          &kp RPAR           &kp STAR          &kp MINUS  &kp N4  &kp N5  &kp N6  &kp SLASH  &trans
+                &trans  &kp CARET        &kp AMPERSAND     &kp LEFT_BRACE    &kp RIGHT_BRACE    &kp UNDERSCORE    &kp N0     &kp N1  &kp N2  &kp N3  &kp PRCNT  &trans
+                                                           &trans            &mo FNC            &sl SYM2          &trans  &trans  &trans
             >;
         };
 
-        mouse {
-            display-name = "MOU";
+        // Low frequency symbols.
+        sym2_layer {
+            display-name = "Sym.2";
             bindings = <
-                &trans &trans &trans &trans &trans &trans           &trans &trans &trans &trans &trans &trans
-                &trans &trans &trans &trans &trans &trans           &trans &trans &trans &trans &trans &trans
-                &trans &trans &trans &trans &trans &trans           &trans &trans &trans &trans &trans &trans
-                            &mkp MCLK &mkp LCLK &mkp RCLK           &mkp LCLK &mkp RCLK &mkp MCLK
+                &trans  &kp HASH   &kp UNDERSCORE  &none     &none  &kp DOLLAR    &kp LS(N1)  &kp LS(N2)  &kp LS(N3)  &kp LS(N4)  &kp LS(N5)  &trans
+                &trans  &kp GRAVE  &kp TILDE       &kp PIPE  &none  &kp GRAVE     &none       &kp LA(A)   &none       &kp LA(S)   &none       &trans
+                &trans  &none      &none           &none     &none  &kp HASH      &none       &none       &none       &none       &none       &trans
+                                                   &trans    &none  &none         &none  &none  &trans
+            >;
+        };
+
+        // Function keys with modifiers
+        fnc_layer {
+            display-name = "FNC";
+            bindings = <
+                &trans        &kp F1      &kp F2        &kp F3        &kp F4        &kp F5          &kp F6          &kp F7   &kp F8           &kp F9    &kp F10      &trans
+                &trans        &sk LCTRL   &sk LSHIFT    &sk LGUI      &sk LALT      &sk RALT        &kp F11         &kp F12  &kp PRINTSCREEN  &unstick  &trans       &trans
+                &bt BT_SEL 4  &bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3    &studio_unlock  &none    &none            &none     &bootloader  &trans
+                                                        &trans        &none         &none           &none  &none  &trans
+            >;
+        };
+
+        mouse_layer {
+            display-name = "Mouse";
+            bindings = <
+                &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+                                        &mkp MCLK  &mkp LCLK  &mkp RCLK    &mkp LCLK  &mkp RCLK  &mkp MCLK
             >;
         };
 
         extra_2 {
-                status = "reserved";
+            status = "reserved";
         };
 
         extra_3 {
-                status = "reserved";
+            status = "reserved";
         };
+    };
+};
+
+// Touch exposes thumb clicks. EXT and Sym also enable trackpad scrolling.
+&is_touching_processor {
+    bindings = <&mo MOUSE>;
+};
+
+&trackpad_listener {
+    scroller {
+        layers = <EXT SYM1>;
     };
 };

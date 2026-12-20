@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" viewBox="0 0 1074 368" role="img" aria-label="Sym.2 layer key positions">
+<style>
+  .key rect { fill: #f4f6f8; stroke: #ccd3db; stroke-width: 1.25; }
+  .key text { fill: #202c3a; text-anchor: middle; }
+  .legend { font-size: 17px; font-weight: 650; }
+  .legend.small { font-size: 12px; }
+  .legend.tiny { font-size: 10px; }
+  text.detail { font-size: 12px; fill: #345062; }
+  .key.extra rect { fill: #ffebd9; stroke: #f3a066; }
+  .key.layerkey rect { fill: #deedff; stroke: #74aff7; }
+  .key.combo rect { stroke: #164d84; stroke-width: 2.5; }
+  .key.transparent rect { fill: #fff; stroke: #cbd7dc; stroke-dasharray: 3 3; }
+  .key.blocked rect { fill: #f2f4f5; stroke: #d5dee2; }
+  .key.transparent text, .key.blocked text { fill: #586b76; }
+</style>
+<rect width="1074" height="368" rx="18" fill="white"/>
+      <g class="key transparent" transform="translate(12.00 35.75)" data-pos="0" data-binding="&amp;trans">
+        <title>&amp;trans</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">↳</text>
+      </g>
+      <g class="key " transform="translate(87.00 35.75)" data-pos="1" data-binding="&amp;kp HASH">
+        <title>&amp;kp HASH</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">#</text>
+      </g>
+      <g class="key " transform="translate(162.00 17.00)" data-pos="2" data-binding="&amp;kp UNDERSCORE">
+        <title>&amp;kp UNDERSCORE</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">_</text>
+      </g>
+      <g class="key blocked" transform="translate(237.00 8.00)" data-pos="3" data-binding="&amp;none">
+        <title>&amp;none</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">—</text>
+      </g>
+      <g class="key blocked" transform="translate(312.00 17.00)" data-pos="4" data-binding="&amp;none">
+        <title>&amp;none</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">—</text>
+      </g>
+      <g class="key " transform="translate(387.00 26.00)" data-pos="5" data-binding="&amp;kp DOLLAR">
+        <title>&amp;kp DOLLAR</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">$</text>
+      </g>
+      <g class="key " transform="translate(612.00 26.00)" data-pos="6" data-binding="&amp;kp LS(N1)">
+        <title>&amp;kp LS(N1)</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">!</text>
+      </g>
+      <g class="key " transform="translate(687.00 17.00)" data-pos="7" data-binding="&amp;kp LS(N2)">
+        <title>&amp;kp LS(N2)</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">@</text>
+      </g>
+      <g class="key " transform="translate(762.00 8.00)" data-pos="8" data-binding="&amp;kp LS(N3)">
+        <title>&amp;kp LS(N3)</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">#</text>
+      </g>
+      <g class="key " transform="translate(837.00 17.00)" data-pos="9" data-binding="&amp;kp LS(N4)">
+        <title>&amp;kp LS(N4)</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">$</text>
+      </g>
+      <g class="key " transform="translate(912.00 35.75)" data-pos="10" data-binding="&amp;kp LS(N5)">
+        <title>&amp;kp LS(N5)</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">%</text>
+      </g>
+      <g class="key transparent" transform="translate(987.00 35.75)" data-pos="11" data-binding="&amp;trans">
+        <title>&amp;trans</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">↳</text>
+      </g>
+      <g class="key transparent" transform="translate(12.00 110.75)" data-pos="12" data-binding="&amp;trans">
+        <title>&amp;trans</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">↳</text>
+      </g>
+      <g class="key " transform="translate(87.00 110.75)" data-pos="13" data-binding="&amp;kp GRAVE">
+        <title>&amp;kp GRAVE</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">`</text>
+      </g>
+      <g class="key " transform="translate(162.00 92.00)" data-pos="14" data-binding="&amp;kp TILDE">
+        <title>&amp;kp TILDE</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">~</text>
+      </g>
+      <g class="key " transform="translate(237.00 83.00)" data-pos="15" data-binding="&amp;kp PIPE">
+        <title>&amp;kp PIPE</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">|</text>
+      </g>
+      <g class="key blocked" transform="translate(312.00 92.00)" data-pos="16" data-binding="&amp;none">
+        <title>&amp;none</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">—</text>
+      </g>
+      <g class="key " transform="translate(387.00 101.00)" data-pos="17" data-binding="&amp;kp GRAVE">
+        <title>&amp;kp GRAVE</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">`</text>
+      </g>
+      <g class="key blocked" transform="translate(612.00 101.00)" data-pos="18" data-binding="&amp;none">
+        <title>&amp;none</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">—</text>
+      </g>
+      <g class="key " transform="translate(687.00 92.00)" data-pos="19" data-binding="&amp;kp LA(A)">
+        <title>&amp;kp LA(A)</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">Alt+A</text>
+      </g>
+      <g class="key blocked" transform="translate(762.00 83.00)" data-pos="20" data-binding="&amp;none">
+        <title>&amp;none</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">—</text>
+      </g>
+      <g class="key " transform="translate(837.00 92.00)" data-pos="21" data-binding="&amp;kp LA(S)">
+        <title>&amp;kp LA(S)</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">Alt+S</text>
+      </g>
+      <g class="key blocked" transform="translate(912.00 110.75)" data-pos="22" data-binding="&amp;none">
+        <title>&amp;none</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">—</text>
+      </g>
+      <g class="key transparent" transform="translate(987.00 110.75)" data-pos="23" data-binding="&amp;trans">
+        <title>&amp;trans</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">↳</text>
+      </g>
+      <g class="key transparent" transform="translate(12.00 185.75)" data-pos="24" data-binding="&amp;trans">
+        <title>&amp;trans</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">↳</text>
+      </g>
+      <g class="key blocked" transform="translate(87.00 185.75)" data-pos="25" data-binding="&amp;none">
+        <title>&amp;none</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">—</text>
+      </g>
+      <g class="key blocked" transform="translate(162.00 167.00)" data-pos="26" data-binding="&amp;none">
+        <title>&amp;none</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">—</text>
+      </g>
+      <g class="key blocked" transform="translate(237.00 158.00)" data-pos="27" data-binding="&amp;none">
+        <title>&amp;none</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">—</text>
+      </g>
+      <g class="key blocked" transform="translate(312.00 167.00)" data-pos="28" data-binding="&amp;none">
+        <title>&amp;none</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">—</text>
+      </g>
+      <g class="key " transform="translate(387.00 176.00)" data-pos="29" data-binding="&amp;kp HASH">
+        <title>&amp;kp HASH</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">#</text>
+      </g>
+      <g class="key blocked" transform="translate(612.00 176.00)" data-pos="30" data-binding="&amp;none">
+        <title>&amp;none</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">—</text>
+      </g>
+      <g class="key blocked" transform="translate(687.00 167.00)" data-pos="31" data-binding="&amp;none">
+        <title>&amp;none</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">—</text>
+      </g>
+      <g class="key blocked" transform="translate(762.00 158.00)" data-pos="32" data-binding="&amp;none">
+        <title>&amp;none</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">—</text>
+      </g>
+      <g class="key blocked" transform="translate(837.00 167.00)" data-pos="33" data-binding="&amp;none">
+        <title>&amp;none</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">—</text>
+      </g>
+      <g class="key blocked" transform="translate(912.00 185.75)" data-pos="34" data-binding="&amp;none">
+        <title>&amp;none</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">—</text>
+      </g>
+      <g class="key transparent" transform="translate(987.00 185.75)" data-pos="35" data-binding="&amp;trans">
+        <title>&amp;trans</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">↳</text>
+      </g>
+      <g class="key transparent" transform="translate(274.50 242.00)" data-pos="36" data-binding="&amp;trans">
+        <title>&amp;trans</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">↳</text>
+      </g>
+      <g class="key blocked" transform="rotate(12.0 349.5 317.0) translate(349.50 242.00)" data-pos="37" data-binding="&amp;none">
+        <title>&amp;none</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">—</text>
+      </g>
+      <g class="key blocked" transform="rotate(24.0 423.00000000000006 332.75) translate(423.00 254.00)" data-pos="38" data-binding="&amp;none">
+        <title>&amp;none</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">—</text>
+      </g>
+      <g class="key blocked" transform="rotate(-24.0 651.0 332.75) translate(576.00 254.00)" data-pos="39" data-binding="&amp;none">
+        <title>&amp;none</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">—</text>
+      </g>
+      <g class="key blocked" transform="rotate(-12.0 724.5 317.0) translate(649.50 242.00)" data-pos="40" data-binding="&amp;none">
+        <title>&amp;none</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">—</text>
+      </g>
+      <g class="key transparent" transform="translate(724.50 242.00)" data-pos="41" data-binding="&amp;trans">
+        <title>&amp;trans</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">↳</text>
+      </g>
+    </svg>

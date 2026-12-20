@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" viewBox="0 0 1074 368" role="img" aria-label="Base layer key positions">
+<style>
+  .key rect { fill: #f4f6f8; stroke: #ccd3db; stroke-width: 1.25; }
+  .key text { fill: #202c3a; text-anchor: middle; }
+  .legend { font-size: 17px; font-weight: 650; }
+  .legend.small { font-size: 12px; }
+  .legend.tiny { font-size: 10px; }
+  text.detail { font-size: 12px; fill: #345062; }
+  .key.extra rect { fill: #ffebd9; stroke: #f3a066; }
+  .key.layerkey rect { fill: #deedff; stroke: #74aff7; }
+  .key.combo rect { stroke: #164d84; stroke-width: 2.5; }
+  .key.transparent rect { fill: #fff; stroke: #cbd7dc; stroke-dasharray: 3 3; }
+  .key.blocked rect { fill: #f2f4f5; stroke: #d5dee2; }
+  .key.transparent text, .key.blocked text { fill: #586b76; }
+</style>
+<rect width="1074" height="368" rx="18" fill="white"/>
+      <g class="key extra" transform="translate(12.00 35.75)" data-pos="0" data-binding="&amp;kp TAB">
+        <title>&amp;kp TAB</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">Tab</text>
+      </g>
+      <g class="key " transform="translate(87.00 35.75)" data-pos="1" data-binding="&amp;kp B">
+        <title>&amp;kp B</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">B</text>
+      </g>
+      <g class="key " transform="translate(162.00 17.00)" data-pos="2" data-binding="&amp;kp Y">
+        <title>&amp;kp Y</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">Y</text>
+      </g>
+      <g class="key " transform="translate(237.00 8.00)" data-pos="3" data-binding="&amp;kp O">
+        <title>&amp;kp O</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">O</text>
+      </g>
+      <g class="key " transform="translate(312.00 17.00)" data-pos="4" data-binding="&amp;kp U">
+        <title>&amp;kp U</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">U</text>
+      </g>
+      <g class="key " transform="translate(387.00 26.00)" data-pos="5" data-binding="&amp;kp Z">
+        <title>&amp;kp Z</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">Z</text>
+      </g>
+      <g class="key " transform="translate(612.00 26.00)" data-pos="6" data-binding="&amp;kp Q">
+        <title>&amp;kp Q</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">Q</text>
+      </g>
+      <g class="key " transform="translate(687.00 17.00)" data-pos="7" data-binding="&amp;kp L">
+        <title>&amp;kp L</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">L</text>
+      </g>
+      <g class="key " transform="translate(762.00 8.00)" data-pos="8" data-binding="&amp;kp D">
+        <title>&amp;kp D</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">D</text>
+      </g>
+      <g class="key " transform="translate(837.00 17.00)" data-pos="9" data-binding="&amp;kp W">
+        <title>&amp;kp W</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">W</text>
+      </g>
+      <g class="key " transform="translate(912.00 35.75)" data-pos="10" data-binding="&amp;kp V">
+        <title>&amp;kp V</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">V</text>
+      </g>
+      <g class="key extra" transform="translate(987.00 35.75)" data-pos="11" data-binding="&amp;kp BSPC">
+        <title>&amp;kp BSPC</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">Bksp</text>
+      </g>
+      <g class="key extra" transform="translate(12.00 110.75)" data-pos="12" data-binding="&amp;kp ESC">
+        <title>&amp;kp ESC</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">Esc</text>
+      </g>
+      <g class="key " transform="translate(87.00 110.75)" data-pos="13" data-binding="&amp;hm LCTRL C">
+        <title>&amp;hm LCTRL C</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="30" class="legend">C</text><text class="detail" x="37.5" y="47">L Ctrl</text>
+      </g>
+      <g class="key " transform="translate(162.00 92.00)" data-pos="14" data-binding="&amp;hm LSHIFT I">
+        <title>&amp;hm LSHIFT I</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="30" class="legend">I</text><text class="detail" x="37.5" y="47">L Shift</text>
+      </g>
+      <g class="key " transform="translate(237.00 83.00)" data-pos="15" data-binding="&amp;hm LGUI E">
+        <title>&amp;hm LGUI E</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="30" class="legend">E</text><text class="detail" x="37.5" y="47">L GUI</text>
+      </g>
+      <g class="key combo" transform="translate(312.00 92.00)" data-pos="16" data-binding="&amp;hm LALT A">
+        <title>&amp;hm LALT A</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="30" class="legend">A</text><text class="detail" x="37.5" y="47">L Alt</text>
+      </g>
+      <g class="key " transform="translate(387.00 101.00)" data-pos="17" data-binding="&amp;kp SQT">
+        <title>&amp;kp SQT</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">&#x27;</text>
+      </g>
+      <g class="key " transform="translate(612.00 101.00)" data-pos="18" data-binding="&amp;kp FSLH">
+        <title>&amp;kp FSLH</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">/</text>
+      </g>
+      <g class="key combo" transform="translate(687.00 92.00)" data-pos="19" data-binding="&amp;hm RALT H">
+        <title>&amp;hm RALT H</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="30" class="legend">H</text><text class="detail" x="37.5" y="47">R Alt</text>
+      </g>
+      <g class="key " transform="translate(762.00 83.00)" data-pos="20" data-binding="&amp;hm RGUI T">
+        <title>&amp;hm RGUI T</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="30" class="legend">T</text><text class="detail" x="37.5" y="47">R GUI</text>
+      </g>
+      <g class="key " transform="translate(837.00 92.00)" data-pos="21" data-binding="&amp;hm RSHIFT S">
+        <title>&amp;hm RSHIFT S</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="30" class="legend">S</text><text class="detail" x="37.5" y="47">R Shift</text>
+      </g>
+      <g class="key " transform="translate(912.00 110.75)" data-pos="22" data-binding="&amp;hm RCTRL N">
+        <title>&amp;hm RCTRL N</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="30" class="legend">N</text><text class="detail" x="37.5" y="47">R Ctrl</text>
+      </g>
+      <g class="key extra" transform="translate(987.00 110.75)" data-pos="23" data-binding="&amp;kp DEL">
+        <title>&amp;kp DEL</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">Del</text>
+      </g>
+      <g class="key extra" transform="translate(12.00 185.75)" data-pos="24" data-binding="&amp;kp LSHIFT">
+        <title>&amp;kp LSHIFT</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">L Shift</text>
+      </g>
+      <g class="key " transform="translate(87.00 185.75)" data-pos="25" data-binding="&amp;kp G">
+        <title>&amp;kp G</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">G</text>
+      </g>
+      <g class="key " transform="translate(162.00 167.00)" data-pos="26" data-binding="&amp;kp X">
+        <title>&amp;kp X</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">X</text>
+      </g>
+      <g class="key " transform="translate(237.00 158.00)" data-pos="27" data-binding="&amp;kp J">
+        <title>&amp;kp J</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">J</text>
+      </g>
+      <g class="key " transform="translate(312.00 167.00)" data-pos="28" data-binding="&amp;kp K">
+        <title>&amp;kp K</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">K</text>
+      </g>
+      <g class="key " transform="translate(387.00 176.00)" data-pos="29" data-binding="&amp;kp COMMA">
+        <title>&amp;kp COMMA</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">,</text>
+      </g>
+      <g class="key " transform="translate(612.00 176.00)" data-pos="30" data-binding="&amp;kp DOT">
+        <title>&amp;kp DOT</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">.</text>
+      </g>
+      <g class="key " transform="translate(687.00 167.00)" data-pos="31" data-binding="&amp;kp R">
+        <title>&amp;kp R</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">R</text>
+      </g>
+      <g class="key " transform="translate(762.00 158.00)" data-pos="32" data-binding="&amp;kp M">
+        <title>&amp;kp M</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">M</text>
+      </g>
+      <g class="key " transform="translate(837.00 167.00)" data-pos="33" data-binding="&amp;kp F">
+        <title>&amp;kp F</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">F</text>
+      </g>
+      <g class="key " transform="translate(912.00 185.75)" data-pos="34" data-binding="&amp;kp P">
+        <title>&amp;kp P</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">P</text>
+      </g>
+      <g class="key extra" transform="translate(987.00 185.75)" data-pos="35" data-binding="&amp;kp ENTER">
+        <title>&amp;kp ENTER</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">Enter</text>
+      </g>
+      <g class="key extra" transform="translate(274.50 242.00)" data-pos="36" data-binding="&amp;kp LGUI">
+        <title>&amp;kp LGUI</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">L GUI</text>
+      </g>
+      <g class="key layerkey" transform="rotate(12.0 349.5 317.0) translate(349.50 242.00)" data-pos="37" data-binding="&amp;sl EXT">
+        <title>&amp;sl EXT</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="30" class="legend">EXT</text><text class="detail" x="37.5" y="47">Sticky</text>
+      </g>
+      <g class="key combo" transform="rotate(24.0 423.00000000000006 332.75) translate(423.00 254.00)" data-pos="38" data-binding="&amp;kp SPACE">
+        <title>&amp;kp SPACE</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">Space</text>
+      </g>
+      <g class="key layerkey" transform="rotate(-24.0 651.0 332.75) translate(576.00 254.00)" data-pos="39" data-binding="&amp;sl SHIFT">
+        <title>&amp;sl SHIFT</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="30" class="legend">Shift</text><text class="detail" x="37.5" y="47">Sticky</text>
+      </g>
+      <g class="key layerkey combo" transform="rotate(-12.0 724.5 317.0) translate(649.50 242.00)" data-pos="40" data-binding="&amp;sl SYM1">
+        <title>&amp;sl SYM1</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="30" class="legend">Sym</text><text class="detail" x="37.5" y="47">Sticky</text>
+      </g>
+      <g class="key extra" transform="translate(724.50 242.00)" data-pos="41" data-binding="&amp;kp RALT">
+        <title>&amp;kp RALT</title>
+        <rect x="3.5" y="3.5" width="68" height="68" rx="9"/>
+        <text x="37.5" y="42" class="legend">R Alt</text>
+      </g>
+    </svg>
