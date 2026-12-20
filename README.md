@@ -93,7 +93,7 @@ If you previously remapped keys in Studio, its saved changes can override a newl
 
 ### Download a GitHub build
 
-1. Open **Actions** in the repository you edited, select **Build ZMK firmware** and open the run for your commit on **mom-toucan**. GitHub builds after each push. In a new fork, use **Enable workflows** in the Actions tab if prompted, then use **Run workflow** and select **mom-toucan** if your commit hasn’t started a build.
+1. Open **Actions** in the repository you edited, select **Build ZMK firmware** and open the run for your commit on **mom-toucan**. GitHub builds after each push. If the Actions tab asks to enable workflows, a repository owner can click **Enable workflows**. If there’s no run for your commit, use **Run workflow**, select **mom-toucan**, and start the build.
 2. Wait for a green check. While signed in, download **firmware** from the run’s **Artifacts** section and unzip it. Keep a copy of a working build so you can go back to it later. [GitHub artifact guide](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/download-workflow-artifacts)
 
 ### Build locally with Nushell and Docker
