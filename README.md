@@ -51,34 +51,25 @@ These shortcuts are for Excel on Windows. The key names below refer to the **typ
 
 ### More layers
 
-<details>
-<summary><strong>SYM · Symbols</strong> — hold NAV, then hold Alt</summary>
+#### SYM · Symbols
 
 ![Symbols. The top row contains exclamation mark through closing parenthesis. Brackets, braces and slashes are on the right.](maps/sym.svg)
 
 Hold the middle left thumb key first, then the outer right thumb key. Tap a symbol and release both thumbs. A dash marks an unused key.
 
-</details>
-
-<details>
-<summary><strong>SYS · Bluetooth, volume and function keys</strong> — hold NAV, then hold NUM</summary>
+#### SYS · Bluetooth, volume and function keys
 
 ![Settings. A through G select Bluetooth profiles 1 through 5. Backspace clears the selected profile. Z unlocks Studio. N, M and comma control volume.](maps/sys.svg)
 
 Hold NAV first, then NUM. The top letter row gives you F1 through F10. H and J give you F11 and F12. **Clear** forgets the active Bluetooth pairing. A dash marks an unused key.
 
-</details>
-
-<details>
-<summary><strong>MOU · Mouse buttons</strong> — touch the trackpad</summary>
+#### MOU · Mouse buttons
 
 ![Mouse. The left thumbs are middle, left and right click. The right thumbs are left, right and middle click.](maps/mou.svg)
 
 Slide one finger to move the pointer or two to scroll. Touching the pad turns the six thumbs into mouse buttons. The dots keep the keys from the layer underneath. Lift your finger before using the thumb keys for typing again.
 
 NUM keeps normal pointer movement. Hold NAV or SYM for single-finger scrolling. Pinch zoom and three-finger shortcuts use Windows key combinations, including when connected to the Mac.
-
-</details>
 
 ## First-time setup
 
